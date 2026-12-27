@@ -1,9 +1,9 @@
 
 # Hi, I'm Damian! 👋
 
-### Senior Software Engineer | Python & Django | AWS | Backend Engineering | AI & Automation
+### Software Engineer | Python & Django | AWS | Backend Engineering | AI & Automation
 
-I'm a **Software Engineer with 15+ years of experience** designing, building, and maintaining scalable backend systems, REST APIs, cloud infrastructure, and full-stack applications.
+I'm a **Software Engineer** with experience designing, building, and maintaining scalable backend systems, REST APIs, cloud infrastructure, and full-stack applications.
 
 My background includes developing production systems, real-time applications, enterprise integrations, and distributed architectures.
 
